@@ -1,0 +1,115 @@
+#EXTM3U
+#EXTINF:-1 group-title="Україна",Українське радіо UR-1
+https://radio.ukr.radio/ur1-mp3
+#EXTINF:-1 group-title="Україна",Тиса-FM
+https://radio.ukr.radio/tysafm-mp3
+#EXTINF:-1 group-title="Україна",Радіо Промінь UR-2
+https://radio.ukr.radio/ur2-mp3
+#EXTINF:-1 group-title="Україна",Радіо Культура UR-3
+https://radio.ukr.radio/ur3-mp3
+#EXTINF:-1 group-title="Україна",Всесвітня служба радіо UR-4
+https://radio.ukr.radio/ur4-mp3
+#EXTINF:-1 group-title="Україна",Радіоточка
+https://radio.ukr.radio/ur5-mp3
+#EXTINF:-1 group-title="Україна",Громадське радіо
+https://hromadske.radio/radio_https_upstream
+#EXTINF:-1 group-title="Україна",Прямий FM
+https://cast.mediaonline.net.ua/prmfm320
+#EXTINF:-1 group-title="Україна",Люкс FM
+http://lux.radio.tvstitch.com/kyiv/lux_adv_sd
+#EXTINF:-1 group-title="Україна",Радіо Максимум
+http://lux.radio.tvstitch.com/kyiv/max_adv_sd
+#EXTINF:-1 group-title="Україна",NRJ Україна
+https://cast.mediaonline.net.ua/nrj320
+#EXTINF:-1 group-title="Україна",Авторадіо
+https://cast.mediaonline.net.ua/avtoradio320
+#EXTINF:-1 group-title="Україна",Закарпаття FM
+http://195.234.148.51:8000/stream
+#EXTINF:-1 group-title="Україна",Радіо Київстар
+https://radio.kyivstar.ua/stream/ukraine/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Chill
+https://radio.kyivstar.ua/stream/chill/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Rock
+https://radio.kyivstar.ua/stream/rock/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Top Hits
+https://radio.kyivstar.ua/stream/tophits/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Retro
+https://radio.kyivstar.ua/stream/retromusic/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Golden Hits
+https://radio.kyivstar.ua/stream/gold/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Urban
+https://radio.kyivstar.ua/stream/rap/master.m3u8
+#EXTINF:-1 group-title="Україна",Радіо Київстар Electro
+https://radio.kyivstar.ua/stream/elektro/master.m3u8
+#EXTINF:-1 group-title="Україна",Svitle Radio
+https://online.svitle.org/hls/svitle/default.m3u8
+#EXTINF:-1 group-title="Україна",Радіо П'ятниця
+https://cast.mediaonline.net.ua/radiopyatnica
+#EXTINF:-1 group-title="Україна",Хіт FM
+https://hitfm.ua/HitFM.m3u
+#EXTINF:-1 group-title="Україна",Хіт FM Українські хіти
+https://hitfm.ua/online
+#EXTINF:-1 group-title="Україна",Radio ROKS
+https://radioroks.ua/live
+#EXTINF:-1 group-title="Україна",Radio ROKS New Rock
+https://radioroks.ua/newrock
+#EXTINF:-1 group-title="Україна",Kiss FM
+https://kissfm.ua/live
+#EXTINF:-1 group-title="Україна",Kiss FM Digital
+https://kissfm.ua/digital
+#EXTINF:-1 group-title="Україна",Kiss FM Deep
+https://kissfm.ua/deep
+#EXTINF:-1 group-title="Україна",Kiss FM Ukrainian
+https://kissfm.ua/ukrainian
+#EXTINF:-1 group-title="Україна",Radio Relax
+https://radiorelax.ua/online
+#EXTINF:-1 group-title="Україна",Radio Melodiya
+https://radio.obozrevatel.com/melodiya
+#EXTINF:-1 group-title="Україна",Мелодія FM Disco
+https://radio.obozrevatel.com/disco
+#EXTINF:-1 group-title="Україна",Мелодія FM International
+https://radio.obozrevatel.com/international
+#EXTINF:-1 group-title="Україна",Радіо Байрактар
+https://radiobayraktar.ua/online
+#EXTINF:-1 group-title="Україна",Галичина FM
+https://galychyna.fm/online
+#EXTINF:-1 group-title="Україна",Radio Jazz
+https://radiojazz.ua/online
+#EXTINF:-1 group-title="Україна",Europa Plus Ukraine
+https://europaplus.kiev.ua/online
+#EXTINF:-1 group-title="Україна",Orange Radio
+https://orange.com.ua/online
+#EXTINF:-1 group-title="Україна",Люкс FM Львів
+https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8
+#EXTINF:-1 group-title="Україна",NRJ UA Hits
+https://cast.mediaonline.net.ua/nrj
+#EXTINF:-1 group-title="Україна",Lounge FM
+https://cast.mediaonline.net.ua/loungefm
+#EXTINF:-1 group-title="Україна",Radio Sfera FM
+https://cdn-br2.live-tv.cloud/sferarvFM/320k/icecast.audio
+#EXTINF:-1 group-title="Україна",Radio Megapolis
+https://cast.megapolis.fm/listen/dnipro/radio.mp3
+#EXTINF:-1 group-title="Україна",Radio Svit
+http://195.234.148.52:8000/;
+#EXTINF:-1 group-title="Україна",Radio Terra
+http://94.124.167.212:8000/terra
+#EXTINF:-1 group-title="Україна",Informator FM
+http://main.inf.fm:9101/
+#EXTINF:-1 group-title="Україна",Radio PTRK
+http://service.ptrk.tv:8000/PTRK
+#EXTINF:-1 group-title="Україна",Radio Nezalezhnist
+http://82.207.109.117:8000/stream
+#EXTINF:-1 group-title="Україна",Rekord FM
+https://a13.asurahosting.com/listen/record_fm_105.2/radio.mp3
+#EXTINF:-1 group-title="Україна",Retro FM
+https://listen1.myradio24.com/5967
+#EXTINF:-1 group-title="Україна",Radio Polis
+https://uk26freenew.listen2myradio.com/live.mp3?typeportmount=s1_37442_stream_602035413
+#EXTINF:-1 group-title="Україна",MY Radio
+https://myradio24.org/88350
+#EXTINF:-1 group-title="Україна",Radio Yug Molodoy
+https://listen4.myradio24.com/18718
+#EXTINF:-1 group-title="Україна",Radio Yuzhnyy Prostor
+https://myradio24.org/4259
+#EXTINF:-1 group-title="Україна",Radio 333
+https://listen1.myradio24.com/63361

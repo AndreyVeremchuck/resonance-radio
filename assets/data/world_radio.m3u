@@ -1,0 +1,63 @@
+#EXTM3U
+#EXTINF:-1 group-title="World",Capital FM UK
+http://media-ice.musicradio.com/CapitalMP3
+#EXTINF:-1 group-title="World",Heart FM UK
+http://media-ice.musicradio.com/HeartMP3
+#EXTINF:-1 group-title="World",Absolute Radio
+http://ais.absoluteradio.co.uk/absolute.mp3
+#EXTINF:-1 group-title="World",Radio Nova France
+http://novazz.ice.infomaniak.ch/novazz_128.mp3
+#EXTINF:-1 group-title="World",FIP France
+http://icecast.radiofrance.fr/fip-midfi.mp3
+#EXTINF:-1 group-title="World",Nostalgie France
+http://scdn.nrjaudio.fm/fr/25001/mp3_128.mp3
+#EXTINF:-1 group-title="World",Radio Zeton Poland
+http://radio.zeton.pl:8000/stream
+#EXTINF:-1 group-title="World",Radio Plus Poland
+http://radio-plus-ice.castnews.pl:8000/radioplus.mp3
+#EXTINF:-1 group-title="World",Europa 2 Slovakia
+http://live.europa2.sk/europa2_128.mp3
+#EXTINF:-1 group-title="World",Fun Radio Slovakia
+http://funradio-ice.streamstudio.sk/funradio.mp3
+#EXTINF:-1 group-title="World",Radio 1 Denmark
+http://live-icy-0.gslr.fm/live/radio1_mp3_hi
+#EXTINF:-1 group-title="World",P3 Denmark
+http://live-icy-0.gslr.fm/p3_mp3_hi
+#EXTINF:-1 group-title="World",Radio Swiss Live
+http://stream.srg-ssr.ch/m/rsc_de/mp3_128
+#EXTINF:-1 group-title="World",Energy Switzerland
+http://energy-live.ice.infomaniak.ch/energyhitonly_128.mp3
+#EXTINF:-1 group-title="World",BBR Portugal
+http://stream-01.muscdn.pt/bbrmp3
+#EXTINF:-1 group-title="World",RNE Spain
+http://rne1-mobile-rr.flumotion.com/rne/rne1.aac
+#EXTINF:-1 group-title="World",Los 40 Spain
+http://playerservices.streamtheworld.com/live.mp3
+#EXTINF:-1 group-title="World",Radio 538 Netherlands
+http://20073.live.streamtheworld.com/RADIO538.mp3
+#EXTINF:-1 group-title="World",Slam FM Netherlands
+http://stream.slam.nl/slam_mp3
+#EXTINF:-1 group-title="World",Radio Veronica Netherlands
+http://icecast.omroep.nl/radio-veronica-mp3
+#EXTINF:-1 group-title="World",RTL Germany
+http://streaming.rtl.de/rtl-hit/mp3/128
+#EXTINF:-1 group-title="World",WDR 1LIVE Germany
+http://wdr-1live-live.ice.wdr.de/live/live/1live/mp3/128/playlist.m3u8
+#EXTINF:-1 group-title="World",Radio Gong Germany
+http://live.radio-gong.de/live/mp3
+#EXTINF:-1 group-title="World",Radio Regenbogen Germany
+http://live.regenbogen.de/live/mp3
+#EXTINF:-1 group-title="World",Italradio Italy
+http://italradio.org:8000/live
+#EXTINF:-1 group-title="World",RTL 102.5 Italy
+http://streaming.rtl.it/rtl1025
+#EXTINF:-1 group-title="World",Radio 105 Italy
+http://streaming.rtl.it/radio105
+#EXTINF:-1 group-title="World",VRT Studio Brussel Belgium
+http://icecast.vrtcdn.be/studiobrussel-mp3
+#EXTINF:-1 group-title="World",Radio 21 Norway
+http://live.radio.no/radio21_mp3_hi
+#EXTINF:-1 group-title="World",P5 Norway
+http://live.radio.no/p5_mp3_hi
+#EXTINF:-1 group-title="World",Radio Sweden
+http://live.sr.se/p3-mp3-192

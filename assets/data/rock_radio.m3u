@@ -1,0 +1,61 @@
+#EXTM3U
+#EXTINF:-1 group-title="Rock",Classic Rock Radio
+http://stream.classicrockradio.de/classicrock.mp3
+#EXTINF:-1 group-title="Rock",Rock Antenne Germany
+http://stream.rockantenne.de/rockantenne/stream/mp3
+#EXTINF:-1 group-title="Rock",Rock FM Romania
+http://stream.rockfm.ro/rockfm.mp3
+#EXTINF:-1 group-title="Rock",Radio Rock Croatia
+http://radio.rockradio.hr:8000/rock
+#EXTINF:-1 group-title="Rock",Hard Rock Radio
+http://stream.hardrockradio.net/live
+#EXTINF:-1 group-title="Rock",Metal Hammer Radio
+http://stream.metalhammer.co.uk/metalhammer.mp3
+#EXTINF:-1 group-title="Rock",Pure Rock Radio
+http://purerockradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Rock FM UK
+http://media-ice.musicradio.com/RockFMMP3
+#EXTINF:-1 group-title="Rock",Absolute Radio
+http://ais.absoluteradio.co.uk/absolute.mp3
+#EXTINF:-1 group-title="Rock",Radio Paradise Rock
+http://stream.radioparadise.com/rock-128
+#EXTINF:-1 group-title="Rock",Deep Purple Radio
+http://deeppurpleradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Led Zeppelin Radio
+http://ledzeppelinradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Pink Floyd Radio
+http://pinkfloydradio.com:8000/live
+#EXTINF:-1 group-title="Rock",The Rock Place
+http://stream.therockplace.com:8000/live
+#EXTINF:-1 group-title="Rock",Radio Metal
+http://radio-metal.com:8000/stream
+#EXTINF:-1 group-title="Rock",Heavy Metal Radio
+http://heavymetal.radio:8000/live
+#EXTINF:-1 group-title="Rock",Slayer Radio
+http://slayerradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Metallica Radio
+http://metallicaradio.net:8000/live
+#EXTINF:-1 group-title="Rock",AC/DC Radio
+http://acdcradio.net:8000/live
+#EXTINF:-1 group-title="Rock",Guns N Roses Radio
+http://gunsnrosesradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Queen Radio
+http://queenradio.net:8000/live
+#EXTINF:-1 group-title="Rock",U2 Radio
+http://u2radio.net:8000/live
+#EXTINF:-1 group-title="Rock",Nirvana Radio
+http://nirvanaradio.net:8000/live
+#EXTINF:-1 group-title="Rock",The Doors Radio
+http://doorsradio.com:8000/live
+#EXTINF:-1 group-title="Rock", Jimi Hendrix Radio
+http://jimihendrixradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Black Sabbath Radio
+http://blacksabbatradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Iron Maiden Radio
+http://ironmaidenradio.net:8000/live
+#EXTINF:-1 group-title="Rock",Red Hot Chili Peppers Radio
+http://rhcpradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Foo Fighters Radio
+http://foofightersradio.com:8000/live
+#EXTINF:-1 group-title="Rock",Audioslave Radio
+http://audioslaveradio.com:8000/live

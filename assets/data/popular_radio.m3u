@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="Pop",BBC Radio 1
+http://stream.live.vc.bbcmedia.co.uk/bbc_radio_one
+#EXTINF:-1 group-title="Pop",NRJ France
+http://scdn.nrjaudio.fm/fr/30001/mp3_128.mp3
+#EXTINF:-1 group-title="Pop",RTL France
+http://streaming.rtl.fr/rtl1/mp3/128
+#EXTINF:-1 group-title="Rock",Classic Rock Florida
+http://classicrockflorida.com:8000/stream
+#EXTINF:-1 group-title="Rock",Radio Paradise
+http://stream.radioparadise.com/aac-320
+#EXTINF:-1 group-title="Rock",KEXP Seattle
+http://kexp-mp3-128.streamguys1.com/kexp128.mp3
+#EXTINF:-1 group-title="Jazz",Smooth Jazz Florida
+http://smoothjazz.cdn.synqfm.com/sjfl-live
+#EXTINF:-1 group-title="Jazz",Jazz24 Seattle
+http://live.amperwave.net/direct/ppm-jazz24mp3-ibc1
+#EXTINF:-1 group-title="Jazz",Radio Swiss Jazz
+http://stream.srg-ssr.ch/m/rsj/mp3_128
+#EXTINF:-1 group-title="Classical",Classic FM UK
+http://media-ice.musicradio.com/ClassicFMMP3
+#EXTINF:-1 group-title="Classical",Radio Swiss Classic
+http://stream.srg-ssr.ch/m/rsc/mp3_128
+#EXTINF:-1 group-title="Classical",Venice Classic Radio
+http://116.202.241.212:8010/stream
+#EXTINF:-1 group-title="Electronic",Beat FM Austria
+http://beatfm.ice.infomaniak.ch/beatfm_128.mp3
+#EXTINF:-1 group-title="Electronic",Frisky Radio
+http://stream.friskyradio.com/frisky_mp3_hi
+#EXTINF:-1 group-title="Electronic",Digitally Imported Trance
+http://prem1.di.fm/trance_hi?listen_key=public
+#EXTINF:-1 group-title="Hip-Hop",Hot 97 USA
+http://cleanairsys.com:8000/hot97
+#EXTINF:-1 group-title="Hip-Hop",BBC Radio 1Xtra
+http://stream.live.vc.bbcmedia.co.uk/bbc_1xtra
+#EXTINF:-1 group-title="Country",Country Radio USA
+http://countryradio.com:8000/stream
+#EXTINF:-1 group-title="News",BBC World Service
+http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTINF:-1 group-title="News",NPR News
+http://npr-ice.streamguys1.com/live.mp3
